@@ -2,7 +2,7 @@ Carpeta para tus instaladores locales
 =====================================
 
 Esta carpeta NO se publica en GitHub. Sirve para que las herramientas de pago
-o con licencia dudosa sigan funcionando sin internet, sin subirlas al repositorio.
+sigan funcionando sin internet, sin subirlas al repositorio.
 
 Copia aqui:
 
