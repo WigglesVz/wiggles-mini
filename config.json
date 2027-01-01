@@ -1,0 +1,13 @@
+{
+    "Cliente":  "",
+    "Tecnico":  "",
+    "WebhookUrl":  "",
+    "Token":  "",
+    "AppsBasicas":  [
+                        "7zip.7zip",
+                        "Google.Chrome",
+                        "VideoLAN.VLC"
+                    ],
+    "SincronizarAlGuardar":  true,
+    "RepoBase":  "https://raw.githubusercontent.com/WigglesVz/wiggles-mini/main"
+}
