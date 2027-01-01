@@ -7,6 +7,10 @@ y sincroniza con Google Sheets cuando hay internet. Incluye módulos portados de
 
 ![flujo](https://img.shields.io/badge/PowerShell-5.1%2B-blue) ![windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6)
 
+![Pestaña Inventario de Wiggles Mini con un equipo de ejemplo](capturas/inventario.png)
+
+*Pestaña Inventario con los datos de un equipo de ejemplo.*
+
 ---
 
 ## 1. Qué hace
