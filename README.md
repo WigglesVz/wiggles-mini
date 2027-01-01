@@ -355,7 +355,7 @@ los portables livianos y el resto se descarga la primera vez que lo pulsas.
 | Nitro Pro 9 | — | PDF. Copia tu instalador a `Tools\Instaladores\NitroPro9.exe`. |
 
 > **Uninstall Tool y Nitro Pro 9 no se publican** en el repositorio: son programas de pago
-> (la copia de Nitro trae serial y web de cracks). Si los quieres a mano, cópialos tú en
+> y no se incluyen. Si tienes tu licencia, copia tu instalador en
 > `Tools\Instaladores\`; el botón los detecta y los abre, y si no están avisa con la ruta
 > exacta. El resto de la pestaña funciona igual.
 
@@ -409,7 +409,7 @@ Los detalles de cada sesión quedan en `Data\Logs\Mini_<fecha>.log`.
 
 ## 11. Modo remoto (sin pendrive)
 
-Pensado para cuando se olvida el pendrive. Jeric solo pega:
+Pensado para cuando se olvida el pendrive. Solo pega este comando:
 
 ```powershell
 irm "https://raw.githubusercontent.com/WigglesVz/wiggles-mini/main/irm.ps1" | iex
@@ -450,7 +450,7 @@ Publica tu copia con `config.json` en blanco: la URL y el token van solo en tu e
 - Windows 10/11, PowerShell 5.1 (incluido). No requiere módulos ni instalar nada.
 - No se envía información a ningún sitio salvo el webhook que configures.
 - Los portables libres viajan en `Tools\Portables`; Nitro Pro 9 y Uninstall Tool **no** se
-  publican (son de pago o con licencia dudosa) y se usan solo si los copias tú.
+  publican: son programas de pago. Si tienes tu licencia, copia tu instalador en `Tools\Instaladores\`.
 - El reporte de salud en PDF usa Edge o Chrome en modo `--headless`. Si no hay ninguno,
   abre el HTML y se puede imprimir a PDF a mano.
 - Wiggles **no** activa licencias: solo informa si Windows y Office están activados.
